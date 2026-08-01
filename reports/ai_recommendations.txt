@@ -1,0 +1,3 @@
+📈 'Senior Citizen' contains 1142 potential outliers.
+📈 'Dependents' contains 1627 potential outliers.
+📈 'Phone Service' contains 682 potential outliers.

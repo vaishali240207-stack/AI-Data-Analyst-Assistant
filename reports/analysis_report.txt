@@ -1,0 +1,47 @@
+AI DATA ANALYST REPORT
+==================================================
+
+Rows : 7043
+Columns : 26
+
+Missing Values
+Count                0
+Zip Code             0
+Latitude             0
+Longitude            0
+Gender               0
+Senior Citizen       0
+Partner              0
+Dependents           0
+Tenure Months        0
+Phone Service        0
+Multiple Lines       0
+Internet Service     0
+Online Security      0
+Online Backup        0
+Device Protection    0
+Tech Support         0
+Streaming TV         0
+Streaming Movies     0
+Contract             0
+Paperless Billing    0
+Payment Method       0
+Monthly Charges      0
+Total Charges        0
+Churn Value          0
+Churn Score          0
+CLTV                 0
+dtype: int64
+
+Summary
+        Count      Zip Code     Latitude    Longitude  ...  Total Charges  Churn Value  Churn Score         CLTV
+count  7043.0   7043.000000  7043.000000  7043.000000  ...    7043.000000  7043.000000  7043.000000  7043.000000
+mean      1.0  93521.964646    36.282441  -119.798880  ...    2281.916928     0.265370    58.699418  4400.295755
+std       0.0   1865.794555     2.455723     2.157889  ...    2265.270398     0.441561    21.525131  1183.057152
+min       1.0  90001.000000    32.555828  -124.301372  ...      18.800000     0.000000     5.000000  2003.000000
+25%       1.0  92102.000000    34.030915  -121.815412  ...     402.225000     0.000000    40.000000  3469.000000
+50%       1.0  93552.000000    36.391777  -119.730885  ...    1397.475000     0.000000    61.000000  4527.000000
+75%       1.0  95351.000000    38.224869  -118.043237  ...    3786.600000     1.000000    75.000000  5380.500000
+max       1.0  96161.000000    41.962127  -114.192901  ...    8684.800000     1.000000   100.000000  6500.000000
+
+[8 rows x 26 columns]
